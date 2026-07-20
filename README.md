@@ -1,7 +1,7 @@
 # github-achievements
 # GitHub Achievements Playground
 
-![GitHub last commit](https://img.shields.io/github/last-commit/<jasminein-pixel>/<github-achievements>)
+![GitHub last commit](https://img.shields.io/github/last-commit/jasminein-pixel/github-achievements)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Status](https://img.shields.io/badge/status-active-success)
 
