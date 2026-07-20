@@ -31,6 +31,7 @@ This repository may be used to work toward achievements such as:
 
 * This repository is intended for educational and testing purposes.
 * Some achievements require collaboration or specific GitHub events and may not be obtainable through this repository alone.
+* i am having some issues with pull shark achievements
 * Workflows and commits are intentionally simple to focus on learning GitHub's features.
 
 ---
